@@ -21,7 +21,7 @@
   body {
     margin: 0; color: var(--text); background: var(--bg);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 16px; line-height: 1.65;
+    font-size: 16px; line-height: 1.5;
   }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
@@ -52,29 +52,30 @@
   .page { display: none; }
   .page.active { display: block; }
   .page h2 { font-size: 1.6rem; margin: 0 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }
-  .page h3 { font-size: 1.15rem; margin: 2rem 0 0.6rem; color: var(--accent-dark); }
-  .interests { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
+  .page h3 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; color: var(--accent-dark); }
+  .page p { margin: 0 0 0.7rem; }
+  .interests { margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
   .interests li { background: var(--accent-light); color: var(--accent-dark); padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.9rem; }
 
-  .pub { padding: 1rem 0; border-bottom: 1px solid var(--border); }
-  .pub:last-child { border-bottom: none; }
+  .pub { padding: 0.35rem 0; line-height: 1.4; }
   .pub-title { font-weight: 600; }
+  .pub-meta, .pub-links { display: inline; }
   .pub-meta { color: var(--muted); font-size: 0.92rem; }
   .pub-links a { font-size: 0.85rem; margin-right: 0.8rem; }
-  .year { font-size: 1.05rem; font-weight: 700; color: var(--accent); margin: 1.8rem 0 0.2rem; }
+  .year { font-size: 1.05rem; font-weight: 700; color: var(--accent); margin: 0.8rem 0 0; }
 
   .themes { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .theme { background: var(--accent-light); border-radius: 6px; padding: 1.1rem 1.3rem; }
+  .theme { background: var(--accent-light); border-radius: 6px; padding: 0.8rem 1.1rem; }
   .theme h4 { margin: 0 0 0.3rem; font-size: 1.05rem; color: var(--accent-dark); }
   .theme p { margin: 0; font-size: 0.95rem; }
-  .sub { font-size: 1rem; margin: 1.5rem 0 0.7rem; }
-  .project { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 6px; padding: 1.1rem 1.3rem; margin-bottom: 1.2rem; }
+  .sub { font-size: 1rem; margin: 1rem 0 0.4rem; }
+  .project { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 6px; padding: 0.8rem 1.1rem; margin-bottom: 0.8rem; }
   .project h4 { margin: 0 0 0.3rem; font-size: 1.08rem; }
   .project .tag { display: inline-block; font-size: 0.78rem; color: var(--accent-dark); background: var(--accent-light); padding: 0.1rem 0.55rem; border-radius: 4px; margin-bottom: 0.5rem; }
   .project p { margin: 0.3rem 0 0; }
 
   .timeline { list-style: none; padding: 0; margin: 0; }
-  .timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 1rem; padding: 0.55rem 0; }
+  .timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 1rem; padding: 0.25rem 0; line-height: 1.4; }
   .timeline .when { color: var(--accent); font-weight: 600; font-size: 0.92rem; }
 
   footer { border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 0.85rem; padding: 1.5rem; }
@@ -114,7 +115,7 @@
     <div class="avatar-fallback">HK</div>
 
     <h1>Hammad Khan</h1>
-    <p class="role">Senior Research Scientist, DPIRD<br>Director, APPN WA Node<br>Adjunct Assoc. Prof., Murdoch University<br>Adjunct Senior Research Fellow, Curtin University</p>
+    <p class="role">Senior Research Scientist, DPIRD<br>Director, APPN WA Node</p>
 
     <ul>
       <li><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Northam, Western Australia</li>
